@@ -1,0 +1,7 @@
+{
+  "name": "Krimance — Enterprise Financial OCR",
+  "description": "Premium, human-centered financial document parsing and transaction intelligence system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
